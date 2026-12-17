@@ -8,7 +8,7 @@
 
 每個 Shell 先測英文路徑。基準通過才繼續跑特殊路徑，基準失敗會標為 `blocked`。每次安裝及執行都在新的專案複本中進行。
 
-**實測案例**　使用 npm 11.19.1 時，Prettier、TypeScript 和 esbuild 在含 `&` 的目錄都能直接執行，但透過 CMD 呼叫 npm 產生的啟動腳本時都會失敗。可查看[四個開源專案的測試結果與重現步驟](https://github.com/mapleYH0123/WinPathCheck/tree/v0.1.0/checks)。
+**實測結果**　[20 個開源專案的 Windows 路徑相容性報告（英文）](https://github.com/mapleYH0123/WinPathCheck/blob/main/reports/2026-12-17/README.md)涵蓋 735 個案例，其中 720 個通過。15 個失敗案例都發生在含 `&` 的路徑中，且都由 CMD 執行 npm 11.19.1 產生的啟動腳本。相同目錄下直接用 Node 執行這 15 個工具，全數通過。
 
 ## 第一次使用
 

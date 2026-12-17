@@ -1,0 +1,106 @@
+project,version,mode,shell,profile,segment,status,exitCode,failure,durationMs
+prettier,3.10.3,direct,cmd,AaB,AaB,pass,0,,697
+prettier,3.10.3,launcher,cmd,AaB,AaB,pass,0,,526
+typescript,7.0.2,direct,cmd,AaB,AaB,pass,0,,1404
+typescript,7.0.2,launcher,cmd,AaB,AaB,pass,0,,1063
+esbuild,0.28.2,direct,cmd,AaB,AaB,pass,0,,574
+esbuild,0.28.2,launcher,cmd,AaB,AaB,pass,0,,407
+eslint,10.17.0,direct,cmd,AaB,AaB,pass,0,,1817
+eslint,10.17.0,launcher,cmd,AaB,AaB,pass,0,,2157
+vite,8.4.4,direct,cmd,AaB,AaB,pass,0,,1231
+vite,8.4.4,launcher,cmd,AaB,AaB,pass,0,,858
+rollup,5.0.0,direct,cmd,AaB,AaB,pass,0,,817
+rollup,5.0.0,launcher,cmd,AaB,AaB,pass,0,,594
+marked,18.4.2,direct,cmd,AaB,AaB,pass,0,,374
+marked,18.4.2,launcher,cmd,AaB,AaB,pass,0,,257
+markdown-it,15.1.0,direct,cmd,AaB,AaB,pass,0,,247
+markdown-it,15.1.0,launcher,cmd,AaB,AaB,pass,0,,262
+uglify-js,3.19.3,direct,cmd,AaB,AaB,pass,0,,351
+uglify-js,3.19.3,launcher,cmd,AaB,AaB,pass,0,,369
+less,4.9.1,direct,cmd,AaB,AaB,pass,0,,424
+less,4.9.1,launcher,cmd,AaB,AaB,pass,0,,614
+coffeescript,2.7.1,direct,cmd,AaB,AaB,pass,0,,265
+coffeescript,2.7.1,launcher,cmd,AaB,AaB,pass,0,,271
+handlebars,4.7.10,direct,cmd,AaB,AaB,pass,0,,406
+handlebars,4.7.10,launcher,cmd,AaB,AaB,pass,0,,415
+mustache,4.2.0,direct,cmd,AaB,AaB,pass,0,,183
+mustache,4.2.0,launcher,cmd,AaB,AaB,pass,0,,174
+svgo,4.1.0,direct,cmd,AaB,AaB,pass,0,,1120
+svgo,4.1.0,launcher,cmd,AaB,AaB,pass,0,,1366
+uuid,14.0.3,direct,cmd,AaB,AaB,pass,0,,195
+uuid,14.0.3,launcher,cmd,AaB,AaB,pass,0,,245
+prettier,3.10.3,direct,cmd,A (test) [01],A (test) [01],pass,0,,400
+prettier,3.10.3,launcher,cmd,A (test) [01],A (test) [01],pass,0,,326
+typescript,7.0.2,direct,cmd,A (test) [01],A (test) [01],pass,0,,894
+typescript,7.0.2,launcher,cmd,A (test) [01],A (test) [01],pass,0,,676
+esbuild,0.28.2,direct,cmd,A (test) [01],A (test) [01],pass,0,,321
+esbuild,0.28.2,launcher,cmd,A (test) [01],A (test) [01],pass,0,,254
+eslint,10.17.0,direct,cmd,A (test) [01],A (test) [01],pass,0,,1039
+eslint,10.17.0,launcher,cmd,A (test) [01],A (test) [01],pass,0,,836
+vite,8.4.4,direct,cmd,A (test) [01],A (test) [01],pass,0,,637
+vite,8.4.4,launcher,cmd,A (test) [01],A (test) [01],pass,0,,865
+rollup,5.0.0,direct,cmd,A (test) [01],A (test) [01],pass,0,,609
+rollup,5.0.0,launcher,cmd,A (test) [01],A (test) [01],pass,0,,588
+marked,18.4.2,direct,cmd,A (test) [01],A (test) [01],pass,0,,203
+marked,18.4.2,launcher,cmd,A (test) [01],A (test) [01],pass,0,,200
+markdown-it,15.1.0,direct,cmd,A (test) [01],A (test) [01],pass,0,,199
+markdown-it,15.1.0,launcher,cmd,A (test) [01],A (test) [01],pass,0,,213
+uglify-js,3.19.3,direct,cmd,A (test) [01],A (test) [01],pass,0,,303
+uglify-js,3.19.3,launcher,cmd,A (test) [01],A (test) [01],pass,0,,324
+less,4.9.1,direct,cmd,A (test) [01],A (test) [01],pass,0,,358
+less,4.9.1,launcher,cmd,A (test) [01],A (test) [01],pass,0,,1201
+coffeescript,2.7.1,direct,cmd,A (test) [01],A (test) [01],pass,0,,492
+coffeescript,2.7.1,launcher,cmd,A (test) [01],A (test) [01],pass,0,,481
+handlebars,4.7.10,direct,cmd,A (test) [01],A (test) [01],pass,0,,627
+handlebars,4.7.10,launcher,cmd,A (test) [01],A (test) [01],pass,0,,428
+mustache,4.2.0,direct,cmd,A (test) [01],A (test) [01],pass,0,,150
+mustache,4.2.0,launcher,cmd,A (test) [01],A (test) [01],pass,0,,186
+svgo,4.1.0,direct,cmd,A (test) [01],A (test) [01],pass,0,,1076
+svgo,4.1.0,launcher,cmd,A (test) [01],A (test) [01],pass,0,,952
+uuid,14.0.3,direct,cmd,A (test) [01],A (test) [01],pass,0,,171
+uuid,14.0.3,launcher,cmd,A (test) [01],A (test) [01],pass,0,,202
+prettier,3.10.3,direct,cmd,A&B,A&B,pass,0,,465
+prettier,3.10.3,launcher,cmd,A&B,A&B,regression,1,module-not-found,208
+prettier,3.10.3,quoted,cmd,A&B,A&B,pass,0,,504
+typescript,7.0.2,direct,cmd,A&B,A&B,pass,0,,1265
+typescript,7.0.2,launcher,cmd,A&B,A&B,regression,1,module-not-found,187
+typescript,7.0.2,quoted,cmd,A&B,A&B,pass,0,,1052
+esbuild,0.28.2,direct,cmd,A&B,A&B,pass,0,,467
+esbuild,0.28.2,launcher,cmd,A&B,A&B,regression,1,module-not-found,179
+esbuild,0.28.2,quoted,cmd,A&B,A&B,pass,0,,409
+eslint,10.17.0,direct,cmd,A&B,A&B,pass,0,,1508
+eslint,10.17.0,launcher,cmd,A&B,A&B,regression,1,module-not-found,176
+eslint,10.17.0,quoted,cmd,A&B,A&B,pass,0,,1255
+vite,8.4.4,direct,cmd,A&B,A&B,pass,0,,903
+vite,8.4.4,launcher,cmd,A&B,A&B,regression,1,module-not-found,214
+vite,8.4.4,quoted,cmd,A&B,A&B,pass,0,,885
+rollup,5.0.0,direct,cmd,A&B,A&B,pass,0,,631
+rollup,5.0.0,launcher,cmd,A&B,A&B,regression,1,module-not-found,211
+rollup,5.0.0,quoted,cmd,A&B,A&B,pass,0,,749
+marked,18.4.2,direct,cmd,A&B,A&B,pass,0,,237
+marked,18.4.2,launcher,cmd,A&B,A&B,regression,1,module-not-found,183
+marked,18.4.2,quoted,cmd,A&B,A&B,pass,0,,288
+markdown-it,15.1.0,direct,cmd,A&B,A&B,pass,0,,255
+markdown-it,15.1.0,launcher,cmd,A&B,A&B,regression,1,module-not-found,175
+markdown-it,15.1.0,quoted,cmd,A&B,A&B,pass,0,,386
+uglify-js,3.19.3,direct,cmd,A&B,A&B,pass,0,,566
+uglify-js,3.19.3,launcher,cmd,A&B,A&B,regression,1,module-not-found,206
+uglify-js,3.19.3,quoted,cmd,A&B,A&B,pass,0,,578
+less,4.9.1,direct,cmd,A&B,A&B,pass,0,,514
+less,4.9.1,launcher,cmd,A&B,A&B,regression,1,module-not-found,212
+less,4.9.1,quoted,cmd,A&B,A&B,pass,0,,588
+coffeescript,2.7.1,direct,cmd,A&B,A&B,pass,0,,299
+coffeescript,2.7.1,launcher,cmd,A&B,A&B,regression,1,module-not-found,190
+coffeescript,2.7.1,quoted,cmd,A&B,A&B,pass,0,,350
+handlebars,4.7.10,direct,cmd,A&B,A&B,pass,0,,559
+handlebars,4.7.10,launcher,cmd,A&B,A&B,regression,1,module-not-found,200
+handlebars,4.7.10,quoted,cmd,A&B,A&B,pass,0,,541
+mustache,4.2.0,direct,cmd,A&B,A&B,pass,0,,161
+mustache,4.2.0,launcher,cmd,A&B,A&B,regression,1,module-not-found,182
+mustache,4.2.0,quoted,cmd,A&B,A&B,pass,0,,216
+svgo,4.1.0,direct,cmd,A&B,A&B,pass,0,,1592
+svgo,4.1.0,launcher,cmd,A&B,A&B,regression,1,module-not-found,173
+svgo,4.1.0,quoted,cmd,A&B,A&B,pass,0,,1343
+uuid,14.0.3,direct,cmd,A&B,A&B,pass,0,,227
+uuid,14.0.3,launcher,cmd,A&B,A&B,regression,1,module-not-found,175
+uuid,14.0.3,quoted,cmd,A&B,A&B,pass,0,,335

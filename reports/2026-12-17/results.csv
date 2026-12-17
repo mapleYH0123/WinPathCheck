@@ -1,0 +1,736 @@
+project,version,mode,shell,profile,segment,status,exitCode,failure,durationMs
+prettier,3.10.3,direct,cmd,baseline,Control,pass,0,,433
+prettier,3.10.3,launcher,cmd,baseline,Control,pass,0,,347
+typescript,7.0.2,direct,cmd,baseline,Control,pass,0,,824
+typescript,7.0.2,launcher,cmd,baseline,Control,pass,0,,765
+esbuild,0.28.2,direct,cmd,baseline,Control,pass,0,,446
+esbuild,0.28.2,launcher,cmd,baseline,Control,pass,0,,343
+eslint,10.17.0,direct,cmd,baseline,Control,pass,0,,1509
+eslint,10.17.0,launcher,cmd,baseline,Control,pass,0,,1288
+vite,8.4.4,direct,cmd,baseline,Control,pass,0,,1017
+vite,8.4.4,launcher,cmd,baseline,Control,pass,0,,998
+rollup,5.0.0,direct,cmd,baseline,Control,pass,0,,710
+rollup,5.0.0,launcher,cmd,baseline,Control,pass,0,,812
+marked,18.4.2,direct,cmd,baseline,Control,pass,0,,305
+marked,18.4.2,launcher,cmd,baseline,Control,pass,0,,817
+markdown-it,15.1.0,direct,cmd,baseline,Control,pass,0,,654
+markdown-it,15.1.0,launcher,cmd,baseline,Control,pass,0,,726
+uglify-js,3.19.3,direct,cmd,baseline,Control,pass,0,,802
+uglify-js,3.19.3,launcher,cmd,baseline,Control,pass,0,,924
+less,4.9.1,direct,cmd,baseline,Control,pass,0,,974
+less,4.9.1,launcher,cmd,baseline,Control,pass,0,,837
+coffeescript,2.7.1,direct,cmd,baseline,Control,pass,0,,384
+coffeescript,2.7.1,launcher,cmd,baseline,Control,pass,0,,449
+handlebars,4.7.10,direct,cmd,baseline,Control,pass,0,,705
+handlebars,4.7.10,launcher,cmd,baseline,Control,pass,0,,685
+mustache,4.2.0,direct,cmd,baseline,Control,pass,0,,310
+mustache,4.2.0,launcher,cmd,baseline,Control,pass,0,,300
+svgo,4.1.0,direct,cmd,baseline,Control,pass,0,,2776
+svgo,4.1.0,launcher,cmd,baseline,Control,pass,0,,1904
+uuid,14.0.3,direct,cmd,baseline,Control,pass,0,,280
+uuid,14.0.3,launcher,cmd,baseline,Control,pass,0,,303
+black,26.10.1,module,cmd,baseline,Control,pass,0,,2255
+pytest,9.2.0,module,cmd,baseline,Control,pass,0,,4955
+ruff,0.17.7,native,cmd,baseline,Control,pass,0,,1139
+yt-dlp,2026.10.21,module,cmd,baseline,Control,pass,0,,3928
+prettier,3.10.3,direct,powershell,baseline,Control,pass,0,,740
+prettier,3.10.3,launcher,powershell,baseline,Control,pass,0,,698
+typescript,7.0.2,direct,powershell,baseline,Control,pass,0,,1118
+typescript,7.0.2,launcher,powershell,baseline,Control,pass,0,,1267
+esbuild,0.28.2,direct,powershell,baseline,Control,pass,0,,749
+esbuild,0.28.2,launcher,powershell,baseline,Control,pass,0,,915
+eslint,10.17.0,direct,powershell,baseline,Control,pass,0,,1842
+eslint,10.17.0,launcher,powershell,baseline,Control,pass,0,,1546
+vite,8.4.4,direct,powershell,baseline,Control,pass,0,,1950
+vite,8.4.4,launcher,powershell,baseline,Control,pass,0,,2767
+rollup,5.0.0,direct,powershell,baseline,Control,pass,0,,1789
+rollup,5.0.0,launcher,powershell,baseline,Control,pass,0,,1479
+marked,18.4.2,direct,powershell,baseline,Control,pass,0,,872
+marked,18.4.2,launcher,powershell,baseline,Control,pass,0,,969
+markdown-it,15.1.0,direct,powershell,baseline,Control,pass,0,,1140
+markdown-it,15.1.0,launcher,powershell,baseline,Control,pass,0,,1326
+uglify-js,3.19.3,direct,powershell,baseline,Control,pass,0,,1084
+uglify-js,3.19.3,launcher,powershell,baseline,Control,pass,0,,1034
+less,4.9.1,direct,powershell,baseline,Control,pass,0,,1091
+less,4.9.1,launcher,powershell,baseline,Control,pass,0,,1458
+coffeescript,2.7.1,direct,powershell,baseline,Control,pass,0,,1269
+coffeescript,2.7.1,launcher,powershell,baseline,Control,pass,0,,1452
+handlebars,4.7.10,direct,powershell,baseline,Control,pass,0,,1700
+handlebars,4.7.10,launcher,powershell,baseline,Control,pass,0,,1646
+mustache,4.2.0,direct,powershell,baseline,Control,pass,0,,981
+mustache,4.2.0,launcher,powershell,baseline,Control,pass,0,,1097
+svgo,4.1.0,direct,powershell,baseline,Control,pass,0,,2557
+svgo,4.1.0,launcher,powershell,baseline,Control,pass,0,,2329
+uuid,14.0.3,direct,powershell,baseline,Control,pass,0,,632
+uuid,14.0.3,launcher,powershell,baseline,Control,pass,0,,687
+black,26.10.1,module,powershell,baseline,Control,pass,0,,1353
+pytest,9.2.0,module,powershell,baseline,Control,pass,0,,2203
+ruff,0.17.7,native,powershell,baseline,Control,pass,0,,411
+yt-dlp,2026.10.21,module,powershell,baseline,Control,pass,0,,1902
+prettier,3.10.3,direct,pwsh,baseline,Control,pass,0,,1092
+prettier,3.10.3,launcher,pwsh,baseline,Control,pass,0,,1110
+typescript,7.0.2,direct,pwsh,baseline,Control,pass,0,,1633
+typescript,7.0.2,launcher,pwsh,baseline,Control,pass,0,,1997
+esbuild,0.28.2,direct,pwsh,baseline,Control,pass,0,,1514
+esbuild,0.28.2,launcher,pwsh,baseline,Control,pass,0,,1355
+eslint,10.17.0,direct,pwsh,baseline,Control,pass,0,,3603
+eslint,10.17.0,launcher,pwsh,baseline,Control,pass,0,,3274
+vite,8.4.4,direct,pwsh,baseline,Control,pass,0,,2110
+vite,8.4.4,launcher,pwsh,baseline,Control,pass,0,,2693
+rollup,5.0.0,direct,pwsh,baseline,Control,pass,0,,2134
+rollup,5.0.0,launcher,pwsh,baseline,Control,pass,0,,2014
+marked,18.4.2,direct,pwsh,baseline,Control,pass,0,,1739
+marked,18.4.2,launcher,pwsh,baseline,Control,pass,0,,2083
+markdown-it,15.1.0,direct,pwsh,baseline,Control,pass,0,,1926
+markdown-it,15.1.0,launcher,pwsh,baseline,Control,pass,0,,1911
+uglify-js,3.19.3,direct,pwsh,baseline,Control,pass,0,,2040
+uglify-js,3.19.3,launcher,pwsh,baseline,Control,pass,0,,1790
+less,4.9.1,direct,pwsh,baseline,Control,pass,0,,1966
+less,4.9.1,launcher,pwsh,baseline,Control,pass,0,,1517
+coffeescript,2.7.1,direct,pwsh,baseline,Control,pass,0,,1040
+coffeescript,2.7.1,launcher,pwsh,baseline,Control,pass,0,,1142
+handlebars,4.7.10,direct,pwsh,baseline,Control,pass,0,,1407
+handlebars,4.7.10,launcher,pwsh,baseline,Control,pass,0,,1326
+mustache,4.2.0,direct,pwsh,baseline,Control,pass,0,,912
+mustache,4.2.0,launcher,pwsh,baseline,Control,pass,0,,898
+svgo,4.1.0,direct,pwsh,baseline,Control,pass,0,,3386
+svgo,4.1.0,launcher,pwsh,baseline,Control,pass,0,,1915
+uuid,14.0.3,direct,pwsh,baseline,Control,pass,0,,770
+uuid,14.0.3,launcher,pwsh,baseline,Control,pass,0,,814
+black,26.10.1,module,pwsh,baseline,Control,pass,0,,1337
+pytest,9.2.0,module,pwsh,baseline,Control,pass,0,,1765
+ruff,0.17.7,native,pwsh,baseline,Control,pass,0,,641
+yt-dlp,2026.10.21,module,pwsh,baseline,Control,pass,0,,2236
+prettier,3.10.3,direct,cmd,chinese,中文路徑,pass,0,,702
+prettier,3.10.3,launcher,cmd,chinese,中文路徑,pass,0,,757
+typescript,7.0.2,direct,cmd,chinese,中文路徑,pass,0,,1905
+typescript,7.0.2,launcher,cmd,chinese,中文路徑,pass,0,,2251
+esbuild,0.28.2,direct,cmd,chinese,中文路徑,pass,0,,785
+esbuild,0.28.2,launcher,cmd,chinese,中文路徑,pass,0,,836
+eslint,10.17.0,direct,cmd,chinese,中文路徑,pass,0,,2222
+eslint,10.17.0,launcher,cmd,chinese,中文路徑,pass,0,,1554
+vite,8.4.4,direct,cmd,chinese,中文路徑,pass,0,,1145
+vite,8.4.4,launcher,cmd,chinese,中文路徑,pass,0,,956
+rollup,5.0.0,direct,cmd,chinese,中文路徑,pass,0,,695
+rollup,5.0.0,launcher,cmd,chinese,中文路徑,pass,0,,874
+marked,18.4.2,direct,cmd,chinese,中文路徑,pass,0,,534
+marked,18.4.2,launcher,cmd,chinese,中文路徑,pass,0,,1115
+markdown-it,15.1.0,direct,cmd,chinese,中文路徑,pass,0,,672
+markdown-it,15.1.0,launcher,cmd,chinese,中文路徑,pass,0,,563
+uglify-js,3.19.3,direct,cmd,chinese,中文路徑,pass,0,,637
+uglify-js,3.19.3,launcher,cmd,chinese,中文路徑,pass,0,,775
+less,4.9.1,direct,cmd,chinese,中文路徑,pass,0,,665
+less,4.9.1,launcher,cmd,chinese,中文路徑,pass,0,,735
+coffeescript,2.7.1,direct,cmd,chinese,中文路徑,pass,0,,260
+coffeescript,2.7.1,launcher,cmd,chinese,中文路徑,pass,0,,295
+handlebars,4.7.10,direct,cmd,chinese,中文路徑,pass,0,,550
+handlebars,4.7.10,launcher,cmd,chinese,中文路徑,pass,0,,442
+mustache,4.2.0,direct,cmd,chinese,中文路徑,pass,0,,162
+mustache,4.2.0,launcher,cmd,chinese,中文路徑,pass,0,,186
+svgo,4.1.0,direct,cmd,chinese,中文路徑,pass,0,,1341
+svgo,4.1.0,launcher,cmd,chinese,中文路徑,pass,0,,1184
+uuid,14.0.3,direct,cmd,chinese,中文路徑,pass,0,,184
+uuid,14.0.3,launcher,cmd,chinese,中文路徑,pass,0,,207
+black,26.10.1,module,cmd,chinese,中文路徑,pass,0,,1441
+pytest,9.2.0,module,cmd,chinese,中文路徑,pass,0,,2283
+ruff,0.17.7,native,cmd,chinese,中文路徑,pass,0,,878
+yt-dlp,2026.10.21,module,cmd,chinese,中文路徑,pass,0,,3057
+prettier,3.10.3,direct,powershell,chinese,中文路徑,pass,0,,1243
+prettier,3.10.3,launcher,powershell,chinese,中文路徑,pass,0,,1617
+typescript,7.0.2,direct,powershell,chinese,中文路徑,pass,0,,2678
+typescript,7.0.2,launcher,powershell,chinese,中文路徑,pass,0,,2486
+esbuild,0.28.2,direct,powershell,chinese,中文路徑,pass,0,,1087
+esbuild,0.28.2,launcher,powershell,chinese,中文路徑,pass,0,,986
+eslint,10.17.0,direct,powershell,chinese,中文路徑,pass,0,,2015
+eslint,10.17.0,launcher,powershell,chinese,中文路徑,pass,0,,1632
+vite,8.4.4,direct,powershell,chinese,中文路徑,pass,0,,1626
+vite,8.4.4,launcher,powershell,chinese,中文路徑,pass,0,,2943
+rollup,5.0.0,direct,powershell,chinese,中文路徑,pass,0,,1543
+rollup,5.0.0,launcher,powershell,chinese,中文路徑,pass,0,,1142
+marked,18.4.2,direct,powershell,chinese,中文路徑,pass,0,,683
+marked,18.4.2,launcher,powershell,chinese,中文路徑,pass,0,,635
+markdown-it,15.1.0,direct,powershell,chinese,中文路徑,pass,0,,635
+markdown-it,15.1.0,launcher,powershell,chinese,中文路徑,pass,0,,670
+uglify-js,3.19.3,direct,powershell,chinese,中文路徑,pass,0,,665
+uglify-js,3.19.3,launcher,powershell,chinese,中文路徑,pass,0,,667
+less,4.9.1,direct,powershell,chinese,中文路徑,pass,0,,669
+less,4.9.1,launcher,powershell,chinese,中文路徑,pass,0,,814
+coffeescript,2.7.1,direct,powershell,chinese,中文路徑,pass,0,,577
+coffeescript,2.7.1,launcher,powershell,chinese,中文路徑,pass,0,,529
+handlebars,4.7.10,direct,powershell,chinese,中文路徑,pass,0,,674
+handlebars,4.7.10,launcher,powershell,chinese,中文路徑,pass,0,,833
+mustache,4.2.0,direct,powershell,chinese,中文路徑,pass,0,,440
+mustache,4.2.0,launcher,powershell,chinese,中文路徑,pass,0,,974
+svgo,4.1.0,direct,powershell,chinese,中文路徑,pass,0,,1918
+svgo,4.1.0,launcher,powershell,chinese,中文路徑,pass,0,,1997
+uuid,14.0.3,direct,powershell,chinese,中文路徑,pass,0,,777
+uuid,14.0.3,launcher,powershell,chinese,中文路徑,pass,0,,810
+black,26.10.1,module,powershell,chinese,中文路徑,pass,0,,1199
+pytest,9.2.0,module,powershell,chinese,中文路徑,pass,0,,1363
+ruff,0.17.7,native,powershell,chinese,中文路徑,pass,0,,433
+yt-dlp,2026.10.21,module,powershell,chinese,中文路徑,pass,0,,1613
+prettier,3.10.3,direct,pwsh,chinese,中文路徑,pass,0,,2095
+prettier,3.10.3,launcher,pwsh,chinese,中文路徑,pass,0,,2798
+typescript,7.0.2,direct,pwsh,chinese,中文路徑,pass,0,,3079
+typescript,7.0.2,launcher,pwsh,chinese,中文路徑,pass,0,,2536
+esbuild,0.28.2,direct,pwsh,chinese,中文路徑,pass,0,,1532
+esbuild,0.28.2,launcher,pwsh,chinese,中文路徑,pass,0,,1446
+eslint,10.17.0,direct,pwsh,chinese,中文路徑,pass,0,,3511
+eslint,10.17.0,launcher,pwsh,chinese,中文路徑,pass,0,,3117
+vite,8.4.4,direct,pwsh,chinese,中文路徑,pass,0,,1591
+vite,8.4.4,launcher,pwsh,chinese,中文路徑,pass,0,,1636
+rollup,5.0.0,direct,pwsh,chinese,中文路徑,pass,0,,1266
+rollup,5.0.0,launcher,pwsh,chinese,中文路徑,pass,0,,1206
+marked,18.4.2,direct,pwsh,chinese,中文路徑,pass,0,,874
+marked,18.4.2,launcher,pwsh,chinese,中文路徑,pass,0,,920
+markdown-it,15.1.0,direct,pwsh,chinese,中文路徑,pass,0,,863
+markdown-it,15.1.0,launcher,pwsh,chinese,中文路徑,pass,0,,1112
+uglify-js,3.19.3,direct,pwsh,chinese,中文路徑,pass,0,,1599
+uglify-js,3.19.3,launcher,pwsh,chinese,中文路徑,pass,0,,1362
+less,4.9.1,direct,pwsh,chinese,中文路徑,pass,0,,1341
+less,4.9.1,launcher,pwsh,chinese,中文路徑,pass,0,,1864
+coffeescript,2.7.1,direct,pwsh,chinese,中文路徑,pass,0,,1063
+coffeescript,2.7.1,launcher,pwsh,chinese,中文路徑,pass,0,,792
+handlebars,4.7.10,direct,pwsh,chinese,中文路徑,pass,0,,915
+handlebars,4.7.10,launcher,pwsh,chinese,中文路徑,pass,0,,1242
+mustache,4.2.0,direct,pwsh,chinese,中文路徑,pass,0,,656
+mustache,4.2.0,launcher,pwsh,chinese,中文路徑,pass,0,,711
+svgo,4.1.0,direct,pwsh,chinese,中文路徑,pass,0,,1491
+svgo,4.1.0,launcher,pwsh,chinese,中文路徑,pass,0,,1726
+uuid,14.0.3,direct,pwsh,chinese,中文路徑,pass,0,,775
+uuid,14.0.3,launcher,pwsh,chinese,中文路徑,pass,0,,881
+black,26.10.1,module,pwsh,chinese,中文路徑,pass,0,,1377
+pytest,9.2.0,module,pwsh,chinese,中文路徑,pass,0,,1919
+ruff,0.17.7,native,pwsh,chinese,中文路徑,pass,0,,995
+yt-dlp,2026.10.21,module,pwsh,chinese,中文路徑,pass,0,,2732
+prettier,3.10.3,direct,cmd,japanese,テスト環境,pass,0,,1063
+prettier,3.10.3,launcher,cmd,japanese,テスト環境,pass,0,,662
+typescript,7.0.2,direct,cmd,japanese,テスト環境,pass,0,,1457
+typescript,7.0.2,launcher,cmd,japanese,テスト環境,pass,0,,1074
+esbuild,0.28.2,direct,cmd,japanese,テスト環境,pass,0,,453
+esbuild,0.28.2,launcher,cmd,japanese,テスト環境,pass,0,,382
+eslint,10.17.0,direct,cmd,japanese,テスト環境,pass,0,,2979
+eslint,10.17.0,launcher,cmd,japanese,テスト環境,pass,0,,2253
+vite,8.4.4,direct,cmd,japanese,テスト環境,pass,0,,2147
+vite,8.4.4,launcher,cmd,japanese,テスト環境,pass,0,,1844
+rollup,5.0.0,direct,cmd,japanese,テスト環境,pass,0,,1353
+rollup,5.0.0,launcher,cmd,japanese,テスト環境,pass,0,,1094
+marked,18.4.2,direct,cmd,japanese,テスト環境,pass,0,,309
+marked,18.4.2,launcher,cmd,japanese,テスト環境,pass,0,,410
+markdown-it,15.1.0,direct,cmd,japanese,テスト環境,pass,0,,663
+markdown-it,15.1.0,launcher,cmd,japanese,テスト環境,pass,0,,570
+uglify-js,3.19.3,direct,cmd,japanese,テスト環境,pass,0,,831
+uglify-js,3.19.3,launcher,cmd,japanese,テスト環境,pass,0,,952
+less,4.9.1,direct,cmd,japanese,テスト環境,pass,0,,2002
+less,4.9.1,launcher,cmd,japanese,テスト環境,pass,0,,2490
+coffeescript,2.7.1,direct,cmd,japanese,テスト環境,pass,0,,1011
+coffeescript,2.7.1,launcher,cmd,japanese,テスト環境,pass,0,,1002
+handlebars,4.7.10,direct,cmd,japanese,テスト環境,pass,0,,1575
+handlebars,4.7.10,launcher,cmd,japanese,テスト環境,pass,0,,1706
+mustache,4.2.0,direct,cmd,japanese,テスト環境,pass,0,,430
+mustache,4.2.0,launcher,cmd,japanese,テスト環境,pass,0,,478
+svgo,4.1.0,direct,cmd,japanese,テスト環境,pass,0,,3022
+svgo,4.1.0,launcher,cmd,japanese,テスト環境,pass,0,,2578
+uuid,14.0.3,direct,cmd,japanese,テスト環境,pass,0,,318
+uuid,14.0.3,launcher,cmd,japanese,テスト環境,pass,0,,339
+black,26.10.1,module,cmd,japanese,テスト環境,pass,0,,2117
+pytest,9.2.0,module,cmd,japanese,テスト環境,pass,0,,3354
+ruff,0.17.7,native,cmd,japanese,テスト環境,pass,0,,1198
+yt-dlp,2026.10.21,module,cmd,japanese,テスト環境,pass,0,,3375
+prettier,3.10.3,direct,powershell,japanese,テスト環境,pass,0,,1399
+prettier,3.10.3,launcher,powershell,japanese,テスト環境,pass,0,,955
+typescript,7.0.2,direct,powershell,japanese,テスト環境,pass,0,,1735
+typescript,7.0.2,launcher,powershell,japanese,テスト環境,pass,0,,1346
+esbuild,0.28.2,direct,powershell,japanese,テスト環境,pass,0,,1360
+esbuild,0.28.2,launcher,powershell,japanese,テスト環境,pass,0,,1768
+eslint,10.17.0,direct,powershell,japanese,テスト環境,pass,0,,2722
+eslint,10.17.0,launcher,powershell,japanese,テスト環境,pass,0,,3879
+vite,8.4.4,direct,powershell,japanese,テスト環境,pass,0,,1912
+vite,8.4.4,launcher,powershell,japanese,テスト環境,pass,0,,2310
+rollup,5.0.0,direct,powershell,japanese,テスト環境,pass,0,,2886
+rollup,5.0.0,launcher,powershell,japanese,テスト環境,pass,0,,3659
+marked,18.4.2,direct,powershell,japanese,テスト環境,pass,0,,1941
+marked,18.4.2,launcher,powershell,japanese,テスト環境,pass,0,,1909
+markdown-it,15.1.0,direct,powershell,japanese,テスト環境,pass,0,,1749
+markdown-it,15.1.0,launcher,powershell,japanese,テスト環境,pass,0,,1382
+uglify-js,3.19.3,direct,powershell,japanese,テスト環境,pass,0,,1456
+uglify-js,3.19.3,launcher,powershell,japanese,テスト環境,pass,0,,1270
+less,4.9.1,direct,powershell,japanese,テスト環境,pass,0,,1581
+less,4.9.1,launcher,powershell,japanese,テスト環境,pass,0,,1298
+coffeescript,2.7.1,direct,powershell,japanese,テスト環境,pass,0,,885
+coffeescript,2.7.1,launcher,powershell,japanese,テスト環境,pass,0,,849
+handlebars,4.7.10,direct,powershell,japanese,テスト環境,pass,0,,973
+handlebars,4.7.10,launcher,powershell,japanese,テスト環境,pass,0,,1080
+mustache,4.2.0,direct,powershell,japanese,テスト環境,pass,0,,779
+mustache,4.2.0,launcher,powershell,japanese,テスト環境,pass,0,,1121
+svgo,4.1.0,direct,powershell,japanese,テスト環境,pass,0,,2609
+svgo,4.1.0,launcher,powershell,japanese,テスト環境,pass,0,,1856
+uuid,14.0.3,direct,powershell,japanese,テスト環境,pass,0,,702
+uuid,14.0.3,launcher,powershell,japanese,テスト環境,pass,0,,598
+black,26.10.1,module,powershell,japanese,テスト環境,pass,0,,1186
+pytest,9.2.0,module,powershell,japanese,テスト環境,pass,0,,1742
+ruff,0.17.7,native,powershell,japanese,テスト環境,pass,0,,412
+yt-dlp,2026.10.21,module,powershell,japanese,テスト環境,pass,0,,1895
+prettier,3.10.3,direct,pwsh,japanese,テスト環境,pass,0,,1856
+prettier,3.10.3,launcher,pwsh,japanese,テスト環境,pass,0,,1732
+typescript,7.0.2,direct,pwsh,japanese,テスト環境,pass,0,,1820
+typescript,7.0.2,launcher,pwsh,japanese,テスト環境,pass,0,,3668
+esbuild,0.28.2,direct,pwsh,japanese,テスト環境,pass,0,,1994
+esbuild,0.28.2,launcher,pwsh,japanese,テスト環境,pass,0,,2598
+eslint,10.17.0,direct,pwsh,japanese,テスト環境,pass,0,,3375
+eslint,10.17.0,launcher,pwsh,japanese,テスト環境,pass,0,,4763
+vite,8.4.4,direct,pwsh,japanese,テスト環境,pass,0,,5483
+vite,8.4.4,launcher,pwsh,japanese,テスト環境,pass,0,,4335
+rollup,5.0.0,direct,pwsh,japanese,テスト環境,pass,0,,2690
+rollup,5.0.0,launcher,pwsh,japanese,テスト環境,pass,0,,2568
+marked,18.4.2,direct,pwsh,japanese,テスト環境,pass,0,,1416
+marked,18.4.2,launcher,pwsh,japanese,テスト環境,pass,0,,1545
+markdown-it,15.1.0,direct,pwsh,japanese,テスト環境,pass,0,,1263
+markdown-it,15.1.0,launcher,pwsh,japanese,テスト環境,pass,0,,1341
+uglify-js,3.19.3,direct,pwsh,japanese,テスト環境,pass,0,,1952
+uglify-js,3.19.3,launcher,pwsh,japanese,テスト環境,pass,0,,1861
+less,4.9.1,direct,pwsh,japanese,テスト環境,pass,0,,1394
+less,4.9.1,launcher,pwsh,japanese,テスト環境,pass,0,,1587
+coffeescript,2.7.1,direct,pwsh,japanese,テスト環境,pass,0,,992
+coffeescript,2.7.1,launcher,pwsh,japanese,テスト環境,pass,0,,1067
+handlebars,4.7.10,direct,pwsh,japanese,テスト環境,pass,0,,1154
+handlebars,4.7.10,launcher,pwsh,japanese,テスト環境,pass,0,,1168
+mustache,4.2.0,direct,pwsh,japanese,テスト環境,pass,0,,880
+mustache,4.2.0,launcher,pwsh,japanese,テスト環境,pass,0,,1086
+svgo,4.1.0,direct,pwsh,japanese,テスト環境,pass,0,,1675
+svgo,4.1.0,launcher,pwsh,japanese,テスト環境,pass,0,,1523
+uuid,14.0.3,direct,pwsh,japanese,テスト環境,pass,0,,1785
+uuid,14.0.3,launcher,pwsh,japanese,テスト環境,pass,0,,1949
+black,26.10.1,module,pwsh,japanese,テスト環境,pass,0,,1780
+pytest,9.2.0,module,pwsh,japanese,テスト環境,pass,0,,1935
+ruff,0.17.7,native,pwsh,japanese,テスト環境,pass,0,,667
+yt-dlp,2026.10.21,module,pwsh,japanese,テスト環境,pass,0,,2050
+prettier,3.10.3,direct,cmd,korean,테스트경로,pass,0,,1004
+prettier,3.10.3,launcher,cmd,korean,테스트경로,pass,0,,909
+typescript,7.0.2,direct,cmd,korean,테스트경로,pass,0,,1797
+typescript,7.0.2,launcher,cmd,korean,테스트경로,pass,0,,968
+esbuild,0.28.2,direct,cmd,korean,테스트경로,pass,0,,505
+esbuild,0.28.2,launcher,cmd,korean,테스트경로,pass,0,,538
+eslint,10.17.0,direct,cmd,korean,테스트경로,pass,0,,1590
+eslint,10.17.0,launcher,cmd,korean,테스트경로,pass,0,,1105
+vite,8.4.4,direct,cmd,korean,테스트경로,pass,0,,999
+vite,8.4.4,launcher,cmd,korean,테스트경로,pass,0,,807
+rollup,5.0.0,direct,cmd,korean,테스트경로,pass,0,,732
+rollup,5.0.0,launcher,cmd,korean,테스트경로,pass,0,,751
+marked,18.4.2,direct,cmd,korean,테스트경로,pass,0,,254
+marked,18.4.2,launcher,cmd,korean,테스트경로,pass,0,,336
+markdown-it,15.1.0,direct,cmd,korean,테스트경로,pass,0,,262
+markdown-it,15.1.0,launcher,cmd,korean,테스트경로,pass,0,,346
+uglify-js,3.19.3,direct,cmd,korean,테스트경로,pass,0,,370
+uglify-js,3.19.3,launcher,cmd,korean,테스트경로,pass,0,,586
+less,4.9.1,direct,cmd,korean,테스트경로,pass,0,,502
+less,4.9.1,launcher,cmd,korean,테스트경로,pass,0,,617
+coffeescript,2.7.1,direct,cmd,korean,테스트경로,pass,0,,257
+coffeescript,2.7.1,launcher,cmd,korean,테스트경로,pass,0,,282
+handlebars,4.7.10,direct,cmd,korean,테스트경로,pass,0,,465
+handlebars,4.7.10,launcher,cmd,korean,테스트경로,pass,0,,475
+mustache,4.2.0,direct,cmd,korean,테스트경로,pass,0,,234
+mustache,4.2.0,launcher,cmd,korean,테스트경로,pass,0,,251
+svgo,4.1.0,direct,cmd,korean,테스트경로,pass,0,,1732
+svgo,4.1.0,launcher,cmd,korean,테스트경로,pass,0,,1490
+uuid,14.0.3,direct,cmd,korean,테스트경로,pass,0,,247
+uuid,14.0.3,launcher,cmd,korean,테스트경로,pass,0,,290
+black,26.10.1,module,cmd,korean,테스트경로,pass,0,,1755
+pytest,9.2.0,module,cmd,korean,테스트경로,pass,0,,3026
+ruff,0.17.7,native,cmd,korean,테스트경로,pass,0,,992
+yt-dlp,2026.10.21,module,cmd,korean,테스트경로,pass,0,,3489
+prettier,3.10.3,direct,powershell,korean,테스트경로,pass,0,,1696
+prettier,3.10.3,launcher,powershell,korean,테스트경로,pass,0,,1624
+typescript,7.0.2,direct,powershell,korean,테스트경로,pass,0,,1360
+typescript,7.0.2,launcher,powershell,korean,테스트경로,pass,0,,1627
+esbuild,0.28.2,direct,powershell,korean,테스트경로,pass,0,,827
+esbuild,0.28.2,launcher,powershell,korean,테스트경로,pass,0,,815
+eslint,10.17.0,direct,powershell,korean,테스트경로,pass,0,,1542
+eslint,10.17.0,launcher,powershell,korean,테스트경로,pass,0,,1545
+vite,8.4.4,direct,powershell,korean,테스트경로,pass,0,,1237
+vite,8.4.4,launcher,powershell,korean,테스트경로,pass,0,,1314
+rollup,5.0.0,direct,powershell,korean,테스트경로,pass,0,,1042
+rollup,5.0.0,launcher,powershell,korean,테스트경로,pass,0,,1093
+marked,18.4.2,direct,powershell,korean,테스트경로,pass,0,,585
+marked,18.4.2,launcher,powershell,korean,테스트경로,pass,0,,799
+markdown-it,15.1.0,direct,powershell,korean,테스트경로,pass,0,,825
+markdown-it,15.1.0,launcher,powershell,korean,테스트경로,pass,0,,763
+uglify-js,3.19.3,direct,powershell,korean,테스트경로,pass,0,,797
+uglify-js,3.19.3,launcher,powershell,korean,테스트경로,pass,0,,883
+less,4.9.1,direct,powershell,korean,테스트경로,pass,0,,987
+less,4.9.1,launcher,powershell,korean,테스트경로,pass,0,,991
+coffeescript,2.7.1,direct,powershell,korean,테스트경로,pass,0,,782
+coffeescript,2.7.1,launcher,powershell,korean,테스트경로,pass,0,,756
+handlebars,4.7.10,direct,powershell,korean,테스트경로,pass,0,,848
+handlebars,4.7.10,launcher,powershell,korean,테스트경로,pass,0,,888
+mustache,4.2.0,direct,powershell,korean,테스트경로,pass,0,,1038
+mustache,4.2.0,launcher,powershell,korean,테스트경로,pass,0,,1481
+svgo,4.1.0,direct,powershell,korean,테스트경로,pass,0,,1944
+svgo,4.1.0,launcher,powershell,korean,테스트경로,pass,0,,1197
+uuid,14.0.3,direct,powershell,korean,테스트경로,pass,0,,428
+uuid,14.0.3,launcher,powershell,korean,테스트경로,pass,0,,585
+black,26.10.1,module,powershell,korean,테스트경로,pass,0,,1191
+pytest,9.2.0,module,powershell,korean,테스트경로,pass,0,,1356
+ruff,0.17.7,native,powershell,korean,테스트경로,pass,0,,337
+yt-dlp,2026.10.21,module,powershell,korean,테스트경로,pass,0,,1521
+prettier,3.10.3,direct,pwsh,korean,테스트경로,pass,0,,2446
+prettier,3.10.3,launcher,pwsh,korean,테스트경로,pass,0,,1765
+typescript,7.0.2,direct,pwsh,korean,테스트경로,pass,0,,2103
+typescript,7.0.2,launcher,pwsh,korean,테스트경로,pass,0,,1969
+esbuild,0.28.2,direct,pwsh,korean,테스트경로,pass,0,,1279
+esbuild,0.28.2,launcher,pwsh,korean,테스트경로,pass,0,,1355
+eslint,10.17.0,direct,pwsh,korean,테스트경로,pass,0,,2048
+eslint,10.17.0,launcher,pwsh,korean,테스트경로,pass,0,,2125
+vite,8.4.4,direct,pwsh,korean,테스트경로,pass,0,,1486
+vite,8.4.4,launcher,pwsh,korean,테스트경로,pass,0,,1893
+rollup,5.0.0,direct,pwsh,korean,테스트경로,pass,0,,1602
+rollup,5.0.0,launcher,pwsh,korean,테스트경로,pass,0,,1670
+marked,18.4.2,direct,pwsh,korean,테스트경로,pass,0,,1134
+marked,18.4.2,launcher,pwsh,korean,테스트경로,pass,0,,1361
+markdown-it,15.1.0,direct,pwsh,korean,테스트경로,pass,0,,1028
+markdown-it,15.1.0,launcher,pwsh,korean,테스트경로,pass,0,,1802
+uglify-js,3.19.3,direct,pwsh,korean,테스트경로,pass,0,,1987
+uglify-js,3.19.3,launcher,pwsh,korean,테스트경로,pass,0,,1186
+less,4.9.1,direct,pwsh,korean,테스트경로,pass,0,,916
+less,4.9.1,launcher,pwsh,korean,테스트경로,pass,0,,1145
+coffeescript,2.7.1,direct,pwsh,korean,테스트경로,pass,0,,1000
+coffeescript,2.7.1,launcher,pwsh,korean,테스트경로,pass,0,,834
+handlebars,4.7.10,direct,pwsh,korean,테스트경로,pass,0,,925
+handlebars,4.7.10,launcher,pwsh,korean,테스트경로,pass,0,,1064
+mustache,4.2.0,direct,pwsh,korean,테스트경로,pass,0,,654
+mustache,4.2.0,launcher,pwsh,korean,테스트경로,pass,0,,667
+svgo,4.1.0,direct,pwsh,korean,테스트경로,pass,0,,1214
+svgo,4.1.0,launcher,pwsh,korean,테스트경로,pass,0,,1408
+uuid,14.0.3,direct,pwsh,korean,테스트경로,pass,0,,690
+uuid,14.0.3,launcher,pwsh,korean,테스트경로,pass,0,,792
+black,26.10.1,module,pwsh,korean,테스트경로,pass,0,,1147
+pytest,9.2.0,module,pwsh,korean,테스트경로,pass,0,,1573
+ruff,0.17.7,native,pwsh,korean,테스트경로,pass,0,,581
+yt-dlp,2026.10.21,module,pwsh,korean,테스트경로,pass,0,,1534
+prettier,3.10.3,direct,cmd,spaces,Folder With Spaces,pass,0,,478
+prettier,3.10.3,launcher,cmd,spaces,Folder With Spaces,pass,0,,372
+typescript,7.0.2,direct,cmd,spaces,Folder With Spaces,pass,0,,1031
+typescript,7.0.2,launcher,cmd,spaces,Folder With Spaces,pass,0,,1094
+esbuild,0.28.2,direct,cmd,spaces,Folder With Spaces,pass,0,,538
+esbuild,0.28.2,launcher,cmd,spaces,Folder With Spaces,pass,0,,387
+eslint,10.17.0,direct,cmd,spaces,Folder With Spaces,pass,0,,1856
+eslint,10.17.0,launcher,cmd,spaces,Folder With Spaces,pass,0,,1139
+vite,8.4.4,direct,cmd,spaces,Folder With Spaces,pass,0,,900
+vite,8.4.4,launcher,cmd,spaces,Folder With Spaces,pass,0,,1081
+rollup,5.0.0,direct,cmd,spaces,Folder With Spaces,pass,0,,1004
+rollup,5.0.0,launcher,cmd,spaces,Folder With Spaces,pass,0,,824
+marked,18.4.2,direct,cmd,spaces,Folder With Spaces,pass,0,,284
+marked,18.4.2,launcher,cmd,spaces,Folder With Spaces,pass,0,,267
+markdown-it,15.1.0,direct,cmd,spaces,Folder With Spaces,pass,0,,351
+markdown-it,15.1.0,launcher,cmd,spaces,Folder With Spaces,pass,0,,347
+uglify-js,3.19.3,direct,cmd,spaces,Folder With Spaces,pass,0,,344
+uglify-js,3.19.3,launcher,cmd,spaces,Folder With Spaces,pass,0,,372
+less,4.9.1,direct,cmd,spaces,Folder With Spaces,pass,0,,391
+less,4.9.1,launcher,cmd,spaces,Folder With Spaces,pass,0,,586
+coffeescript,2.7.1,direct,cmd,spaces,Folder With Spaces,pass,0,,236
+coffeescript,2.7.1,launcher,cmd,spaces,Folder With Spaces,pass,0,,232
+handlebars,4.7.10,direct,cmd,spaces,Folder With Spaces,pass,0,,431
+handlebars,4.7.10,launcher,cmd,spaces,Folder With Spaces,pass,0,,486
+mustache,4.2.0,direct,cmd,spaces,Folder With Spaces,pass,0,,177
+mustache,4.2.0,launcher,cmd,spaces,Folder With Spaces,pass,0,,180
+svgo,4.1.0,direct,cmd,spaces,Folder With Spaces,pass,0,,1224
+svgo,4.1.0,launcher,cmd,spaces,Folder With Spaces,pass,0,,1237
+uuid,14.0.3,direct,cmd,spaces,Folder With Spaces,pass,0,,194
+uuid,14.0.3,launcher,cmd,spaces,Folder With Spaces,pass,0,,224
+black,26.10.1,module,cmd,spaces,Folder With Spaces,pass,0,,1600
+pytest,9.2.0,module,cmd,spaces,Folder With Spaces,pass,0,,2994
+ruff,0.17.7,native,cmd,spaces,Folder With Spaces,pass,0,,946
+yt-dlp,2026.10.21,module,cmd,spaces,Folder With Spaces,pass,0,,2516
+prettier,3.10.3,direct,powershell,spaces,Folder With Spaces,pass,0,,761
+prettier,3.10.3,launcher,powershell,spaces,Folder With Spaces,pass,0,,855
+typescript,7.0.2,direct,powershell,spaces,Folder With Spaces,pass,0,,1451
+typescript,7.0.2,launcher,powershell,spaces,Folder With Spaces,pass,0,,1759
+esbuild,0.28.2,direct,powershell,spaces,Folder With Spaces,pass,0,,816
+esbuild,0.28.2,launcher,powershell,spaces,Folder With Spaces,pass,0,,820
+eslint,10.17.0,direct,powershell,spaces,Folder With Spaces,pass,0,,1459
+eslint,10.17.0,launcher,powershell,spaces,Folder With Spaces,pass,0,,2243
+vite,8.4.4,direct,powershell,spaces,Folder With Spaces,pass,0,,1202
+vite,8.4.4,launcher,powershell,spaces,Folder With Spaces,pass,0,,1154
+rollup,5.0.0,direct,powershell,spaces,Folder With Spaces,pass,0,,901
+rollup,5.0.0,launcher,powershell,spaces,Folder With Spaces,pass,0,,1017
+marked,18.4.2,direct,powershell,spaces,Folder With Spaces,pass,0,,624
+marked,18.4.2,launcher,powershell,spaces,Folder With Spaces,pass,0,,610
+markdown-it,15.1.0,direct,powershell,spaces,Folder With Spaces,pass,0,,544
+markdown-it,15.1.0,launcher,powershell,spaces,Folder With Spaces,pass,0,,682
+uglify-js,3.19.3,direct,powershell,spaces,Folder With Spaces,pass,0,,615
+uglify-js,3.19.3,launcher,powershell,spaces,Folder With Spaces,pass,0,,833
+less,4.9.1,direct,powershell,spaces,Folder With Spaces,pass,0,,750
+less,4.9.1,launcher,powershell,spaces,Folder With Spaces,pass,0,,918
+coffeescript,2.7.1,direct,powershell,spaces,Folder With Spaces,pass,0,,829
+coffeescript,2.7.1,launcher,powershell,spaces,Folder With Spaces,pass,0,,689
+handlebars,4.7.10,direct,powershell,spaces,Folder With Spaces,pass,0,,829
+handlebars,4.7.10,launcher,powershell,spaces,Folder With Spaces,pass,0,,890
+mustache,4.2.0,direct,powershell,spaces,Folder With Spaces,pass,0,,565
+mustache,4.2.0,launcher,powershell,spaces,Folder With Spaces,pass,0,,670
+svgo,4.1.0,direct,powershell,spaces,Folder With Spaces,pass,0,,1589
+svgo,4.1.0,launcher,powershell,spaces,Folder With Spaces,pass,0,,1355
+uuid,14.0.3,direct,powershell,spaces,Folder With Spaces,pass,0,,550
+uuid,14.0.3,launcher,powershell,spaces,Folder With Spaces,pass,0,,763
+black,26.10.1,module,powershell,spaces,Folder With Spaces,pass,0,,1239
+pytest,9.2.0,module,powershell,spaces,Folder With Spaces,pass,0,,1711
+ruff,0.17.7,native,powershell,spaces,Folder With Spaces,pass,0,,429
+yt-dlp,2026.10.21,module,powershell,spaces,Folder With Spaces,pass,0,,1735
+prettier,3.10.3,direct,pwsh,spaces,Folder With Spaces,pass,0,,1243
+prettier,3.10.3,launcher,pwsh,spaces,Folder With Spaces,pass,0,,1468
+typescript,7.0.2,direct,pwsh,spaces,Folder With Spaces,pass,0,,2275
+typescript,7.0.2,launcher,pwsh,spaces,Folder With Spaces,pass,0,,1932
+esbuild,0.28.2,direct,pwsh,spaces,Folder With Spaces,pass,0,,1163
+esbuild,0.28.2,launcher,pwsh,spaces,Folder With Spaces,pass,0,,1869
+eslint,10.17.0,direct,pwsh,spaces,Folder With Spaces,pass,0,,2172
+eslint,10.17.0,launcher,pwsh,spaces,Folder With Spaces,pass,0,,1700
+vite,8.4.4,direct,pwsh,spaces,Folder With Spaces,pass,0,,1400
+vite,8.4.4,launcher,pwsh,spaces,Folder With Spaces,pass,0,,1441
+rollup,5.0.0,direct,pwsh,spaces,Folder With Spaces,pass,0,,1357
+rollup,5.0.0,launcher,pwsh,spaces,Folder With Spaces,pass,0,,1439
+marked,18.4.2,direct,pwsh,spaces,Folder With Spaces,pass,0,,1202
+marked,18.4.2,launcher,pwsh,spaces,Folder With Spaces,pass,0,,1118
+markdown-it,15.1.0,direct,pwsh,spaces,Folder With Spaces,pass,0,,1008
+markdown-it,15.1.0,launcher,pwsh,spaces,Folder With Spaces,pass,0,,1161
+uglify-js,3.19.3,direct,pwsh,spaces,Folder With Spaces,pass,0,,1331
+uglify-js,3.19.3,launcher,pwsh,spaces,Folder With Spaces,pass,0,,1057
+less,4.9.1,direct,pwsh,spaces,Folder With Spaces,pass,0,,993
+less,4.9.1,launcher,pwsh,spaces,Folder With Spaces,pass,0,,1478
+coffeescript,2.7.1,direct,pwsh,spaces,Folder With Spaces,pass,0,,931
+coffeescript,2.7.1,launcher,pwsh,spaces,Folder With Spaces,pass,0,,1056
+handlebars,4.7.10,direct,pwsh,spaces,Folder With Spaces,pass,0,,1104
+handlebars,4.7.10,launcher,pwsh,spaces,Folder With Spaces,pass,0,,1246
+mustache,4.2.0,direct,pwsh,spaces,Folder With Spaces,pass,0,,744
+mustache,4.2.0,launcher,pwsh,spaces,Folder With Spaces,pass,0,,718
+svgo,4.1.0,direct,pwsh,spaces,Folder With Spaces,pass,0,,1711
+svgo,4.1.0,launcher,pwsh,spaces,Folder With Spaces,pass,0,,1563
+uuid,14.0.3,direct,pwsh,spaces,Folder With Spaces,pass,0,,793
+uuid,14.0.3,launcher,pwsh,spaces,Folder With Spaces,pass,0,,752
+black,26.10.1,module,pwsh,spaces,Folder With Spaces,pass,0,,1272
+pytest,9.2.0,module,pwsh,spaces,Folder With Spaces,pass,0,,1674
+ruff,0.17.7,native,pwsh,spaces,Folder With Spaces,pass,0,,622
+yt-dlp,2026.10.21,module,pwsh,spaces,Folder With Spaces,pass,0,,1795
+prettier,3.10.3,direct,cmd,unicode,café-Łódź-Ω-𠮷,pass,0,,439
+prettier,3.10.3,launcher,cmd,unicode,café-Łódź-Ω-𠮷,pass,0,,350
+typescript,7.0.2,direct,cmd,unicode,café-Łódź-Ω-𠮷,pass,0,,1073
+typescript,7.0.2,launcher,cmd,unicode,café-Łódź-Ω-𠮷,pass,0,,732
+esbuild,0.28.2,direct,cmd,unicode,café-Łódź-Ω-𠮷,pass,0,,388
+esbuild,0.28.2,launcher,cmd,unicode,café-Łódź-Ω-𠮷,pass,0,,310
+eslint,10.17.0,direct,cmd,unicode,café-Łódź-Ω-𠮷,pass,0,,1241
+eslint,10.17.0,launcher,cmd,unicode,café-Łódź-Ω-𠮷,pass,0,,1008
+vite,8.4.4,direct,cmd,unicode,café-Łódź-Ω-𠮷,pass,0,,698
+vite,8.4.4,launcher,cmd,unicode,café-Łódź-Ω-𠮷,pass,0,,638
+rollup,5.0.0,direct,cmd,unicode,café-Łódź-Ω-𠮷,pass,0,,638
+rollup,5.0.0,launcher,cmd,unicode,café-Łódź-Ω-𠮷,pass,0,,675
+marked,18.4.2,direct,cmd,unicode,café-Łódź-Ω-𠮷,pass,0,,190
+marked,18.4.2,launcher,cmd,unicode,café-Łódź-Ω-𠮷,pass,0,,225
+markdown-it,15.1.0,direct,cmd,unicode,café-Łódź-Ω-𠮷,pass,0,,236
+markdown-it,15.1.0,launcher,cmd,unicode,café-Łódź-Ω-𠮷,pass,0,,222
+uglify-js,3.19.3,direct,cmd,unicode,café-Łódź-Ω-𠮷,pass,0,,308
+uglify-js,3.19.3,launcher,cmd,unicode,café-Łódź-Ω-𠮷,pass,0,,376
+less,4.9.1,direct,cmd,unicode,café-Łódź-Ω-𠮷,pass,0,,404
+less,4.9.1,launcher,cmd,unicode,café-Łódź-Ω-𠮷,pass,0,,500
+coffeescript,2.7.1,direct,cmd,unicode,café-Łódź-Ω-𠮷,pass,0,,234
+coffeescript,2.7.1,launcher,cmd,unicode,café-Łódź-Ω-𠮷,pass,0,,235
+handlebars,4.7.10,direct,cmd,unicode,café-Łódź-Ω-𠮷,pass,0,,403
+handlebars,4.7.10,launcher,cmd,unicode,café-Łódź-Ω-𠮷,pass,0,,413
+mustache,4.2.0,direct,cmd,unicode,café-Łódź-Ω-𠮷,pass,0,,145
+mustache,4.2.0,launcher,cmd,unicode,café-Łódź-Ω-𠮷,pass,0,,209
+svgo,4.1.0,direct,cmd,unicode,café-Łódź-Ω-𠮷,pass,0,,1249
+svgo,4.1.0,launcher,cmd,unicode,café-Łódź-Ω-𠮷,pass,0,,1187
+uuid,14.0.3,direct,cmd,unicode,café-Łódź-Ω-𠮷,pass,0,,205
+uuid,14.0.3,launcher,cmd,unicode,café-Łódź-Ω-𠮷,pass,0,,227
+black,26.10.1,module,cmd,unicode,café-Łódź-Ω-𠮷,pass,0,,1634
+pytest,9.2.0,module,cmd,unicode,café-Łódź-Ω-𠮷,pass,0,,2583
+ruff,0.17.7,native,cmd,unicode,café-Łódź-Ω-𠮷,pass,0,,863
+yt-dlp,2026.10.21,module,cmd,unicode,café-Łódź-Ω-𠮷,pass,0,,2162
+prettier,3.10.3,direct,powershell,unicode,café-Łódź-Ω-𠮷,pass,0,,727
+prettier,3.10.3,launcher,powershell,unicode,café-Łódź-Ω-𠮷,pass,0,,798
+typescript,7.0.2,direct,powershell,unicode,café-Łódź-Ω-𠮷,pass,0,,1149
+typescript,7.0.2,launcher,powershell,unicode,café-Łódź-Ω-𠮷,pass,0,,1135
+esbuild,0.28.2,direct,powershell,unicode,café-Łódź-Ω-𠮷,pass,0,,636
+esbuild,0.28.2,launcher,powershell,unicode,café-Łódź-Ω-𠮷,pass,0,,681
+eslint,10.17.0,direct,powershell,unicode,café-Łódź-Ω-𠮷,pass,0,,1173
+eslint,10.17.0,launcher,powershell,unicode,café-Łódź-Ω-𠮷,pass,0,,1349
+vite,8.4.4,direct,powershell,unicode,café-Łódź-Ω-𠮷,pass,0,,913
+vite,8.4.4,launcher,powershell,unicode,café-Łódź-Ω-𠮷,pass,0,,923
+rollup,5.0.0,direct,powershell,unicode,café-Łódź-Ω-𠮷,pass,0,,844
+rollup,5.0.0,launcher,powershell,unicode,café-Łódź-Ω-𠮷,pass,0,,955
+marked,18.4.2,direct,powershell,unicode,café-Łódź-Ω-𠮷,pass,0,,509
+marked,18.4.2,launcher,powershell,unicode,café-Łódź-Ω-𠮷,pass,0,,630
+markdown-it,15.1.0,direct,powershell,unicode,café-Łódź-Ω-𠮷,pass,0,,560
+markdown-it,15.1.0,launcher,powershell,unicode,café-Łódź-Ω-𠮷,pass,0,,751
+uglify-js,3.19.3,direct,powershell,unicode,café-Łódź-Ω-𠮷,pass,0,,627
+uglify-js,3.19.3,launcher,powershell,unicode,café-Łódź-Ω-𠮷,pass,0,,729
+less,4.9.1,direct,powershell,unicode,café-Łódź-Ω-𠮷,pass,0,,774
+less,4.9.1,launcher,powershell,unicode,café-Łódź-Ω-𠮷,pass,0,,983
+coffeescript,2.7.1,direct,powershell,unicode,café-Łódź-Ω-𠮷,pass,0,,586
+coffeescript,2.7.1,launcher,powershell,unicode,café-Łódź-Ω-𠮷,pass,0,,625
+handlebars,4.7.10,direct,powershell,unicode,café-Łódź-Ω-𠮷,pass,0,,854
+handlebars,4.7.10,launcher,powershell,unicode,café-Łódź-Ω-𠮷,pass,0,,728
+mustache,4.2.0,direct,powershell,unicode,café-Łódź-Ω-𠮷,pass,0,,550
+mustache,4.2.0,launcher,powershell,unicode,café-Łódź-Ω-𠮷,pass,0,,557
+svgo,4.1.0,direct,powershell,unicode,café-Łódź-Ω-𠮷,pass,0,,1372
+svgo,4.1.0,launcher,powershell,unicode,café-Łódź-Ω-𠮷,pass,0,,1498
+uuid,14.0.3,direct,powershell,unicode,café-Łódź-Ω-𠮷,pass,0,,506
+uuid,14.0.3,launcher,powershell,unicode,café-Łódź-Ω-𠮷,pass,0,,510
+black,26.10.1,module,powershell,unicode,café-Łódź-Ω-𠮷,pass,0,,1238
+pytest,9.2.0,module,powershell,unicode,café-Łódź-Ω-𠮷,pass,0,,1476
+ruff,0.17.7,native,powershell,unicode,café-Łódź-Ω-𠮷,pass,0,,385
+yt-dlp,2026.10.21,module,powershell,unicode,café-Łódź-Ω-𠮷,pass,0,,2070
+prettier,3.10.3,direct,pwsh,unicode,café-Łódź-Ω-𠮷,pass,0,,1158
+prettier,3.10.3,launcher,pwsh,unicode,café-Łódź-Ω-𠮷,pass,0,,1265
+typescript,7.0.2,direct,pwsh,unicode,café-Łódź-Ω-𠮷,pass,0,,1488
+typescript,7.0.2,launcher,pwsh,unicode,café-Łódź-Ω-𠮷,pass,0,,1686
+esbuild,0.28.2,direct,pwsh,unicode,café-Łódź-Ω-𠮷,pass,0,,963
+esbuild,0.28.2,launcher,pwsh,unicode,café-Łódź-Ω-𠮷,pass,0,,1246
+eslint,10.17.0,direct,pwsh,unicode,café-Łódź-Ω-𠮷,pass,0,,1435
+eslint,10.17.0,launcher,pwsh,unicode,café-Łódź-Ω-𠮷,pass,0,,1615
+vite,8.4.4,direct,pwsh,unicode,café-Łódź-Ω-𠮷,pass,0,,1229
+vite,8.4.4,launcher,pwsh,unicode,café-Łódź-Ω-𠮷,pass,0,,1479
+rollup,5.0.0,direct,pwsh,unicode,café-Łódź-Ω-𠮷,pass,0,,1340
+rollup,5.0.0,launcher,pwsh,unicode,café-Łódź-Ω-𠮷,pass,0,,1406
+marked,18.4.2,direct,pwsh,unicode,café-Łódź-Ω-𠮷,pass,0,,1053
+marked,18.4.2,launcher,pwsh,unicode,café-Łódź-Ω-𠮷,pass,0,,1071
+markdown-it,15.1.0,direct,pwsh,unicode,café-Łódź-Ω-𠮷,pass,0,,967
+markdown-it,15.1.0,launcher,pwsh,unicode,café-Łódź-Ω-𠮷,pass,0,,1119
+uglify-js,3.19.3,direct,pwsh,unicode,café-Łódź-Ω-𠮷,pass,0,,976
+uglify-js,3.19.3,launcher,pwsh,unicode,café-Łódź-Ω-𠮷,pass,0,,1014
+less,4.9.1,direct,pwsh,unicode,café-Łódź-Ω-𠮷,pass,0,,1095
+less,4.9.1,launcher,pwsh,unicode,café-Łódź-Ω-𠮷,pass,0,,1126
+coffeescript,2.7.1,direct,pwsh,unicode,café-Łódź-Ω-𠮷,pass,0,,971
+coffeescript,2.7.1,launcher,pwsh,unicode,café-Łódź-Ω-𠮷,pass,0,,995
+handlebars,4.7.10,direct,pwsh,unicode,café-Łódź-Ω-𠮷,pass,0,,902
+handlebars,4.7.10,launcher,pwsh,unicode,café-Łódź-Ω-𠮷,pass,0,,1419
+mustache,4.2.0,direct,pwsh,unicode,café-Łódź-Ω-𠮷,pass,0,,812
+mustache,4.2.0,launcher,pwsh,unicode,café-Łódź-Ω-𠮷,pass,0,,807
+svgo,4.1.0,direct,pwsh,unicode,café-Łódź-Ω-𠮷,pass,0,,1970
+svgo,4.1.0,launcher,pwsh,unicode,café-Łódź-Ω-𠮷,pass,0,,1535
+uuid,14.0.3,direct,pwsh,unicode,café-Łódź-Ω-𠮷,pass,0,,707
+uuid,14.0.3,launcher,pwsh,unicode,café-Łódź-Ω-𠮷,pass,0,,720
+black,26.10.1,module,pwsh,unicode,café-Łódź-Ω-𠮷,pass,0,,1547
+pytest,9.2.0,module,pwsh,unicode,café-Łódź-Ω-𠮷,pass,0,,1634
+ruff,0.17.7,native,pwsh,unicode,café-Łódź-Ω-𠮷,pass,0,,600
+yt-dlp,2026.10.21,module,pwsh,unicode,café-Łódź-Ω-𠮷,pass,0,,1764
+prettier,3.10.3,direct,cmd,special,A&B (test) [01],pass,0,,447
+prettier,3.10.3,launcher,cmd,special,A&B (test) [01],regression,1,module-not-found,169
+typescript,7.0.2,direct,cmd,special,A&B (test) [01],pass,0,,845
+typescript,7.0.2,launcher,cmd,special,A&B (test) [01],regression,1,module-not-found,169
+esbuild,0.28.2,direct,cmd,special,A&B (test) [01],pass,0,,400
+esbuild,0.28.2,launcher,cmd,special,A&B (test) [01],regression,1,module-not-found,172
+eslint,10.17.0,direct,cmd,special,A&B (test) [01],pass,0,,1169
+eslint,10.17.0,launcher,cmd,special,A&B (test) [01],regression,1,module-not-found,182
+vite,8.4.4,direct,cmd,special,A&B (test) [01],pass,0,,779
+vite,8.4.4,launcher,cmd,special,A&B (test) [01],regression,1,module-not-found,203
+rollup,5.0.0,direct,cmd,special,A&B (test) [01],pass,0,,614
+rollup,5.0.0,launcher,cmd,special,A&B (test) [01],regression,1,module-not-found,177
+marked,18.4.2,direct,cmd,special,A&B (test) [01],pass,0,,196
+marked,18.4.2,launcher,cmd,special,A&B (test) [01],regression,1,module-not-found,169
+markdown-it,15.1.0,direct,cmd,special,A&B (test) [01],pass,0,,248
+markdown-it,15.1.0,launcher,cmd,special,A&B (test) [01],regression,1,module-not-found,151
+uglify-js,3.19.3,direct,cmd,special,A&B (test) [01],pass,0,,333
+uglify-js,3.19.3,launcher,cmd,special,A&B (test) [01],regression,1,module-not-found,169
+less,4.9.1,direct,cmd,special,A&B (test) [01],pass,0,,381
+less,4.9.1,launcher,cmd,special,A&B (test) [01],regression,1,module-not-found,174
+coffeescript,2.7.1,direct,cmd,special,A&B (test) [01],pass,0,,233
+coffeescript,2.7.1,launcher,cmd,special,A&B (test) [01],regression,1,module-not-found,179
+handlebars,4.7.10,direct,cmd,special,A&B (test) [01],pass,0,,402
+handlebars,4.7.10,launcher,cmd,special,A&B (test) [01],regression,1,module-not-found,135
+mustache,4.2.0,direct,cmd,special,A&B (test) [01],pass,0,,148
+mustache,4.2.0,launcher,cmd,special,A&B (test) [01],regression,1,module-not-found,154
+svgo,4.1.0,direct,cmd,special,A&B (test) [01],pass,0,,1088
+svgo,4.1.0,launcher,cmd,special,A&B (test) [01],regression,1,module-not-found,142
+uuid,14.0.3,direct,cmd,special,A&B (test) [01],pass,0,,166
+uuid,14.0.3,launcher,cmd,special,A&B (test) [01],regression,1,module-not-found,153
+black,26.10.1,module,cmd,special,A&B (test) [01],pass,0,,1553
+pytest,9.2.0,module,cmd,special,A&B (test) [01],pass,0,,2613
+ruff,0.17.7,native,cmd,special,A&B (test) [01],pass,0,,902
+yt-dlp,2026.10.21,module,cmd,special,A&B (test) [01],pass,0,,2383
+prettier,3.10.3,direct,powershell,special,A&B (test) [01],pass,0,,697
+prettier,3.10.3,launcher,powershell,special,A&B (test) [01],pass,0,,694
+typescript,7.0.2,direct,powershell,special,A&B (test) [01],pass,0,,1101
+typescript,7.0.2,launcher,powershell,special,A&B (test) [01],pass,0,,1197
+esbuild,0.28.2,direct,powershell,special,A&B (test) [01],pass,0,,634
+esbuild,0.28.2,launcher,powershell,special,A&B (test) [01],pass,0,,750
+eslint,10.17.0,direct,powershell,special,A&B (test) [01],pass,0,,1171
+eslint,10.17.0,launcher,powershell,special,A&B (test) [01],pass,0,,1177
+vite,8.4.4,direct,powershell,special,A&B (test) [01],pass,0,,881
+vite,8.4.4,launcher,powershell,special,A&B (test) [01],pass,0,,966
+rollup,5.0.0,direct,powershell,special,A&B (test) [01],pass,0,,816
+rollup,5.0.0,launcher,powershell,special,A&B (test) [01],pass,0,,992
+marked,18.4.2,direct,powershell,special,A&B (test) [01],pass,0,,518
+marked,18.4.2,launcher,powershell,special,A&B (test) [01],pass,0,,685
+markdown-it,15.1.0,direct,powershell,special,A&B (test) [01],pass,0,,527
+markdown-it,15.1.0,launcher,powershell,special,A&B (test) [01],pass,0,,598
+uglify-js,3.19.3,direct,powershell,special,A&B (test) [01],pass,0,,685
+uglify-js,3.19.3,launcher,powershell,special,A&B (test) [01],pass,0,,825
+less,4.9.1,direct,powershell,special,A&B (test) [01],pass,0,,935
+less,4.9.1,launcher,powershell,special,A&B (test) [01],pass,0,,798
+coffeescript,2.7.1,direct,powershell,special,A&B (test) [01],pass,0,,455
+coffeescript,2.7.1,launcher,powershell,special,A&B (test) [01],pass,0,,559
+handlebars,4.7.10,direct,powershell,special,A&B (test) [01],pass,0,,650
+handlebars,4.7.10,launcher,powershell,special,A&B (test) [01],pass,0,,652
+mustache,4.2.0,direct,powershell,special,A&B (test) [01],pass,0,,398
+mustache,4.2.0,launcher,powershell,special,A&B (test) [01],pass,0,,449
+svgo,4.1.0,direct,powershell,special,A&B (test) [01],pass,0,,1119
+svgo,4.1.0,launcher,powershell,special,A&B (test) [01],pass,0,,1357
+uuid,14.0.3,direct,powershell,special,A&B (test) [01],pass,0,,872
+uuid,14.0.3,launcher,powershell,special,A&B (test) [01],pass,0,,473
+black,26.10.1,module,powershell,special,A&B (test) [01],pass,0,,1015
+pytest,9.2.0,module,powershell,special,A&B (test) [01],pass,0,,1415
+ruff,0.17.7,native,powershell,special,A&B (test) [01],pass,0,,339
+yt-dlp,2026.10.21,module,powershell,special,A&B (test) [01],pass,0,,1449
+prettier,3.10.3,direct,pwsh,special,A&B (test) [01],pass,0,,1081
+prettier,3.10.3,launcher,pwsh,special,A&B (test) [01],pass,0,,1170
+typescript,7.0.2,direct,pwsh,special,A&B (test) [01],pass,0,,1525
+typescript,7.0.2,launcher,pwsh,special,A&B (test) [01],pass,0,,1635
+esbuild,0.28.2,direct,pwsh,special,A&B (test) [01],pass,0,,967
+esbuild,0.28.2,launcher,pwsh,special,A&B (test) [01],pass,0,,1074
+eslint,10.17.0,direct,pwsh,special,A&B (test) [01],pass,0,,1409
+eslint,10.17.0,launcher,pwsh,special,A&B (test) [01],pass,0,,1559
+vite,8.4.4,direct,pwsh,special,A&B (test) [01],pass,0,,1296
+vite,8.4.4,launcher,pwsh,special,A&B (test) [01],pass,0,,1522
+rollup,5.0.0,direct,pwsh,special,A&B (test) [01],pass,0,,1520
+rollup,5.0.0,launcher,pwsh,special,A&B (test) [01],pass,0,,1521
+marked,18.4.2,direct,pwsh,special,A&B (test) [01],pass,0,,803
+marked,18.4.2,launcher,pwsh,special,A&B (test) [01],pass,0,,927
+markdown-it,15.1.0,direct,pwsh,special,A&B (test) [01],pass,0,,802
+markdown-it,15.1.0,launcher,pwsh,special,A&B (test) [01],pass,0,,840
+uglify-js,3.19.3,direct,pwsh,special,A&B (test) [01],pass,0,,855
+uglify-js,3.19.3,launcher,pwsh,special,A&B (test) [01],pass,0,,937
+less,4.9.1,direct,pwsh,special,A&B (test) [01],pass,0,,1077
+less,4.9.1,launcher,pwsh,special,A&B (test) [01],pass,0,,1380
+coffeescript,2.7.1,direct,pwsh,special,A&B (test) [01],pass,0,,778
+coffeescript,2.7.1,launcher,pwsh,special,A&B (test) [01],pass,0,,872
+handlebars,4.7.10,direct,pwsh,special,A&B (test) [01],pass,0,,904
+handlebars,4.7.10,launcher,pwsh,special,A&B (test) [01],pass,0,,967
+mustache,4.2.0,direct,pwsh,special,A&B (test) [01],pass,0,,670
+mustache,4.2.0,launcher,pwsh,special,A&B (test) [01],pass,0,,707
+svgo,4.1.0,direct,pwsh,special,A&B (test) [01],pass,0,,1333
+svgo,4.1.0,launcher,pwsh,special,A&B (test) [01],pass,0,,1342
+uuid,14.0.3,direct,pwsh,special,A&B (test) [01],pass,0,,660
+uuid,14.0.3,launcher,pwsh,special,A&B (test) [01],pass,0,,767
+black,26.10.1,module,pwsh,special,A&B (test) [01],pass,0,,1114
+pytest,9.2.0,module,pwsh,special,A&B (test) [01],pass,0,,1630
+ruff,0.17.7,native,pwsh,special,A&B (test) [01],pass,0,,592
+yt-dlp,2026.10.21,module,pwsh,special,A&B (test) [01],pass,0,,1751
+tomli,2.5.0,source,cmd,baseline,Control,pass,0,,3588
+tomli,2.5.0,source,cmd,chinese,中文路徑,pass,0,,2853
+tomli,2.5.0,source,cmd,japanese,テスト環境,pass,0,,2868
+tomli,2.5.0,source,cmd,korean,테스트경로,pass,0,,2902
+tomli,2.5.0,source,cmd,spaces,Folder With Spaces,pass,0,,3219
+tomli,2.5.0,source,cmd,unicode,café-Łódź-Ω-𠮷,pass,0,,3107
+tomli,2.5.0,source,cmd,special,A&B (test) [01],pass,0,,2711
+tomli,2.5.0,source,powershell,baseline,Control,pass,0,,3165
+tomli,2.5.0,source,powershell,chinese,中文路徑,pass,0,,3061
+tomli,2.5.0,source,powershell,japanese,テスト環境,pass,0,,3285
+tomli,2.5.0,source,powershell,korean,테스트경로,pass,0,,4341
+tomli,2.5.0,source,powershell,spaces,Folder With Spaces,pass,0,,4111
+tomli,2.5.0,source,powershell,unicode,café-Łódź-Ω-𠮷,pass,0,,3054
+tomli,2.5.0,source,powershell,special,A&B (test) [01],pass,0,,3193
+tomli,2.5.0,source,pwsh,baseline,Control,pass,0,,3318
+tomli,2.5.0,source,pwsh,chinese,中文路徑,pass,0,,3750
+tomli,2.5.0,source,pwsh,japanese,テスト環境,pass,0,,5558
+tomli,2.5.0,source,pwsh,korean,테스트경로,pass,0,,5308
+tomli,2.5.0,source,pwsh,spaces,Folder With Spaces,pass,0,,4979
+tomli,2.5.0,source,pwsh,unicode,café-Łódź-Ω-𠮷,pass,0,,4664
+tomli,2.5.0,source,pwsh,special,A&B (test) [01],pass,0,,4002

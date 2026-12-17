@@ -1,0 +1,9 @@
+{
+  "id": "offline",
+  "title": "WinPathCheck fixture",
+  "url": "https://example.invalid/offline.mp4",
+  "ext": "mp4",
+  "extractor": "generic",
+  "extractor_key": "Generic",
+  "webpage_url": "https://example.invalid/offline"
+}

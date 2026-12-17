@@ -1,5 +1,9 @@
 # Windows compatibility checks
 
+See the [20-project Windows report](../reports/2026-12-17/README.md) for the expanded results, [individual cases](../reports/2026-12-17/results.csv) and [reproduction guide](matrix/README.md).
+
+## Original v0.1.0 checks
+
 [繁體中文實測紀錄](../docs/verification.md) · [v0.1.0 results (JSON)](https://github.com/mapleYH0123/WinPathCheck/releases/download/v0.1.0/winpathcheck-0.1.0-checks.json)
 
 On December 17, 2026, **144 of 147 cases passed** on Windows x64. Three failures occurred when CMD ran an npm-generated launcher from `A&B (test) [01]`. All three CLI programs worked when started through their Node entry points in the same path profile.
