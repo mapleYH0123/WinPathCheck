@@ -1,0 +1,36 @@
+{
+  "name": "winpathcheck",
+  "version": "0.1.0",
+  "description": "Test Windows command-line tools in clean copies of a project with Unicode, spaces and shell metacharacters in the path.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mapleYH0123/WinPathCheck.git"
+  },
+  "bugs": "https://github.com/mapleYH0123/WinPathCheck/issues",
+  "homepage": "https://github.com/mapleYH0123/WinPathCheck#readme",
+  "type": "commonjs",
+  "bin": {
+    "winpathcheck": "bin/winpathcheck.js"
+  },
+  "engines": {
+    "node": ">=22.3"
+  },
+  "os": ["win32"],
+  "files": [
+    "bin/",
+    "src/",
+    "examples/",
+    "docs/",
+    "action.js",
+    "action.yml",
+    "README.en.md"
+  ],
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "demo": "node bin/winpathcheck.js demo",
+    "smoke": "node bin/winpathcheck.js --cwd examples/npm-cli --setup \"npm.cmd ci --offline --ignore-scripts --no-audit --no-fund\" --command \"node ./node_modules/wpc-hello/hello.js\" --json .winpathcheck/smoke.json --markdown .winpathcheck/smoke.md",
+    "probe:npm": "node bin/winpathcheck.js --cwd examples/npm-cli --setup \"npm.cmd ci --offline --ignore-scripts --no-audit --no-fund\" --command \".\\node_modules\\.bin\\wpc-hello\" --json .winpathcheck/npm.json --markdown .winpathcheck/npm.md"
+  },
+  "keywords": ["windows", "unicode", "powershell", "cli", "testing", "github-actions"]
+}

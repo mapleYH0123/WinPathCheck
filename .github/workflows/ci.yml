@@ -1,0 +1,32 @@
+name: Windows checks
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: windows-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v6
+        with:
+          node-version: '24'
+          package-manager-cache: false
+      - run: npm.cmd ci --offline --no-audit --no-fund --ignore-scripts
+      - run: npm.cmd test
+      - name: Install and run a local package in all path profiles
+        uses: ./
+        with:
+          working-directory: examples/npm-cli
+          setup: npm.cmd ci --offline --ignore-scripts --no-audit --no-fund
+          command: node ./node_modules/wpc-hello/hello.js
+          shells: cmd,powershell,pwsh
+          profiles: all
+          report-path: .winpathcheck/ci.json

@@ -1,0 +1,34 @@
+name: WinPathCheck
+description: Compare a Windows command in a plain path and copies with Unicode, spaces and special characters.
+inputs:
+  command:
+    description: Trusted command to test in each clean project copy.
+    required: true
+  setup:
+    description: Optional install or build step before each test.
+    required: false
+  working-directory:
+    description: Directory to copy, relative to the workspace.
+    default: '.'
+  profiles:
+    description: Comma-separated subset of chinese,japanese,korean,spaces,unicode,special.
+    default: all
+  shells:
+    description: Comma-separated subset of cmd,powershell,pwsh. Auto selects installed shells.
+    default: auto
+  timeout:
+    description: Timeout per phase in seconds.
+    default: '120'
+  report-path:
+    description: Optional JSON file relative to the workflow workspace.
+    required: false
+outputs:
+  outcome:
+    description: passed, regression or incomplete.
+  regressions:
+    description: Number of special-path failures after a passing baseline.
+  blocked:
+    description: Number of failed baselines.
+runs:
+  using: node24
+  main: action.js

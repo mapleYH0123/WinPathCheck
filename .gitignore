@@ -1,0 +1,8 @@
+node_modules/
+.winpathcheck/
+coverage/
+*.tgz
+*.log
+.env
+.env.local
+checks/*/build/

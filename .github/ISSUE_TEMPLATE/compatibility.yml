@@ -1,0 +1,35 @@
+name: Windows path compatibility
+description: Report a missed path issue, a false alarm, or a problem running WinPathCheck.
+title: "[Compatibility] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Share a minimal example that others can run locally. Replace usernames and private paths.
+        Remove credentials and sensitive output before posting. English and Traditional Chinese are welcome.
+  - type: input
+    id: versions
+    attributes:
+      label: Test environment
+      description: Include WinPathCheck, Windows, Node.js and shell versions. Include npm and the console code page if relevant.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Reproduction steps
+      description: Provide a small example and the exact setup, command, shells and profiles to run.
+    validations:
+      required: true
+  - type: textarea
+    id: results
+    attributes:
+      label: Expected and actual results
+      description: Include the control result and the failing case. The Markdown report is usually sufficient.
+    validations:
+      required: true
+  - type: textarea
+    id: isolation
+    attributes:
+      label: Additional checks
+      description: If available, compare running the command manually, using another shell, or launching the underlying program directly.
