@@ -1,8 +1,10 @@
 # WinPathCheck
 
+[![npm 版本](https://img.shields.io/npm/v/winpathcheck)](https://www.npmjs.com/package/winpathcheck)
+[![npm 每月下載量](https://img.shields.io/npm/dm/winpathcheck)](https://www.npmjs.com/package/winpathcheck)
 [![Windows checks](https://github.com/mapleYH0123/WinPathCheck/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/mapleYH0123/WinPathCheck/actions/workflows/ci.yml)
 
-[English](README.md) · [下載 v0.1.0](https://github.com/mapleYH0123/WinPathCheck/releases/tag/v0.1.0) · [架構與規劃](docs/architecture.md) · [實測紀錄](docs/verification.md)
+[English](README.md) · [npm 套件](https://www.npmjs.com/package/winpathcheck) · [架構與規劃](docs/architecture.md) · [實測紀錄](docs/verification.md)
 
 同一個 CLI 放到 `中文路徑` 或 `A&B (test) [01]` 還能正常啟動嗎？WinPathCheck 在 Windows 上用 CMD、Windows PowerShell 5.1 與 PowerShell 7 測試專案，找出只有換路徑才出現的失敗。
 
@@ -12,36 +14,45 @@
 
 ## 第一次使用
 
-需要 Windows 與 Node.js 22.3 以上，建議 Node.js 24。無第三方執行期相依套件。從 [GitHub Release](https://github.com/mapleYH0123/WinPathCheck/releases/tag/v0.1.0) 下載安裝包與 SHA256SUMS，在下載目錄中核對 SHA-256 後，可離線安裝到目前的 npm 專案。
+需要 Windows 與 Node.js 22.3 以上，建議使用 Node.js 24。透過 `npx` 就能直接執行，無須全域安裝。
 
 ```powershell
-Get-FileHash .\winpathcheck-0.1.0.tgz -Algorithm SHA256
-npm.cmd install --offline --ignore-scripts --save-dev .\winpathcheck-0.1.0.tgz
-.\node_modules\.bin\winpathcheck.cmd --help
+npx winpathcheck --help
 ```
 
-若要開發或試用範例，可以直接使用原始碼。
+第一次執行時，`npx` 可能會詢問是否下載套件。若 PowerShell 封鎖 `npx.ps1`，可將範例中的 `npx` 換成 `npx.cmd`。
+
+在任意目錄都能執行內建範例，觀察路徑差異如何顯示在報告中。
 
 ```powershell
-git clone https://github.com/mapleYH0123/WinPathCheck.git
-Set-Location WinPathCheck
-node .\bin\winpathcheck.js --help
-node .\bin\winpathcheck.js demo --verbose
+npx winpathcheck demo --verbose
 ```
 
 `demo` 會建立一個刻意省略 UTF-8 BOM 的 PowerShell 啟動腳本。使用傳統 ANSI 字碼頁的 Windows PowerShell 5.1 可能找不到腳本內嵌的中文路徑。此時結束碼 1 代表成功偵測到差異。系統設定不同，結果也可能不同。
 
-想先跑一個預期全部通過的案例，可以在原始碼目錄執行 `npm.cmd run smoke`，它會離線安裝內附的範例套件。
-
 ## 測試自己的專案
 
-以下範例假設相鄰的 `my-cli` 目錄內有 `package-lock.json` 和 `test` 指令。請換成自己的專案路徑。
+在具備 `package-lock.json` 和 `test` 指令的可信任 npm 專案根目錄中，先用 CMD 比較 `Control` 和 `中文路徑` 兩組結果。
 
 ```powershell
-node .\bin\winpathcheck.js --cwd ..\my-cli --setup "npm.cmd ci" --command "npm.cmd test" --profiles chinese,spaces,special --shells cmd,powershell,pwsh --json .winpathcheck/result.json --markdown .winpathcheck/result.md
+npx winpathcheck --setup "npm.cmd ci" --command "npm.cmd test" --shells cmd --profiles chinese
 ```
 
-第一次可用 `--shells cmd --profiles chinese`，只會執行基準和中文兩組。測試其他語言的專案也可以直接傳入 `--command "python -m pytest"`，需先備妥相應的執行環境。每個 Shell 都會解析你提供的指令，請使用它支援的語法。
+每個案例都會建立不含 `node_modules` 的新複本，並在其中執行 `--setup` 安裝相依套件。如果測試指令無須安裝套件，就可以省略 `--setup`。
+
+若要在所有已安裝的 Shell 測試三種路徑並儲存兩種格式的報告，請在同一個專案根目錄執行下列指令。
+
+```powershell
+npx winpathcheck --setup "npm.cmd ci" --command "npm.cmd test" --profiles chinese,spaces,special --json .winpathcheck/result.json --markdown .winpathcheck/result.md
+```
+
+在 CI 中可指定版本，並將 `--yes` 放在套件名稱前方以略過下載提示。WinPathCheck 的參數則放在套件名稱後方。
+
+```powershell
+npx --yes winpathcheck@0.1.1 --setup "npm.cmd ci" --command "npm.cmd test" --shells cmd --profiles chinese
+```
+
+若要測試其他目錄，可加上 `--cwd ..\my-cli`。測試其他語言的專案也可以直接傳入 `--command "python -m pytest"`，需先備妥相應的執行環境。每個 Shell 都會解析你提供的指令，請使用它支援的語法。
 
 | 參數 | 用途 |
 | --- | --- |
@@ -116,11 +127,14 @@ Action 輸出 `outcome`、`regressions` 和 `blocked` 並寫入工作摘要。�
 ## 開發
 
 ```powershell
+git clone https://github.com/mapleYH0123/WinPathCheck.git
+Set-Location WinPathCheck
+node .\bin\winpathcheck.js --help
 npm.cmd test
 npm.cmd run smoke
 npm.cmd run probe:npm
 ```
 
-最後一條指令會改透過 npm 產生的啟動腳本執行套件，在部分版本的 CMD 特殊路徑案例會回傳 1。詳細結果見[實測紀錄](docs/verification.md)。
+`npm.cmd run smoke` 會離線安裝並執行內附的範例套件。最後一條指令會改透過 npm 產生的啟動腳本執行套件，在部分版本的 CMD 特殊路徑案例會回傳 1。詳細結果見[實測紀錄](docs/verification.md)。如需離線安裝初版，可參考 [v0.1.0 的安裝說明](https://github.com/mapleYH0123/WinPathCheck/blob/v0.1.0/README.md)。
 
 授權採用 [MIT](LICENSE)。
