@@ -4,7 +4,7 @@
 [![Monthly npm downloads](https://img.shields.io/npm/dm/winpathcheck)](https://www.npmjs.com/package/winpathcheck)
 [![Windows checks](https://github.com/mapleYH0123/WinPathCheck/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/mapleYH0123/WinPathCheck/actions/workflows/ci.yml)
 
-[Quick start](#quick-start) · [GitHub Actions](#github-actions) · [20-project report](https://github.com/mapleYH0123/WinPathCheck/blob/main/reports/2026-12-17/README.md) · [Compatibility checks](https://github.com/mapleYH0123/WinPathCheck/tree/main/checks) · [繁體中文](README.zh-TW.md)
+[Quick start](#quick-start) · [GitHub Actions](#github-actions) · [20-project report](https://github.com/mapleYH0123/WinPathCheck/blob/main/reports/2026-12-17/README.md) · [Compatibility checks](https://github.com/mapleYH0123/WinPathCheck/tree/main/checks) · [繁體中文](docs/README.zh-TW.md)
 
 **Test your CLI in Windows paths with spaces, Unicode characters and shell metacharacters.** WinPathCheck runs your command in fresh copies of your project using CMD, Windows PowerShell 5.1 and PowerShell 7.
 
@@ -49,7 +49,7 @@ npx winpathcheck --setup "npm.cmd ci" --command "npm.cmd test" --profiles chines
 To pin the version and skip the download prompt in CI, place `--yes` before the package name. Put WinPathCheck options after it.
 
 ```powershell
-npx --yes winpathcheck@0.1.1 --setup "npm.cmd ci" --command "npm.cmd test" --shells cmd --profiles chinese
+npx --yes winpathcheck@0.1.2 --setup "npm.cmd ci" --command "npm.cmd test" --shells cmd --profiles chinese
 ```
 
 - Use `--cwd ..\my-cli` to test another directory. The default is the current directory.

@@ -4,7 +4,7 @@
 [![npm 每月下載量](https://img.shields.io/npm/dm/winpathcheck)](https://www.npmjs.com/package/winpathcheck)
 [![Windows checks](https://github.com/mapleYH0123/WinPathCheck/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/mapleYH0123/WinPathCheck/actions/workflows/ci.yml)
 
-[English](README.md) · [npm 套件](https://www.npmjs.com/package/winpathcheck) · [架構與規劃](docs/architecture.md) · [實測紀錄](docs/verification.md)
+[English](../README.md) · [npm 套件](https://www.npmjs.com/package/winpathcheck) · [架構與規劃](architecture.md) · [實測紀錄](verification.md)
 
 同一個 CLI 放到 `中文路徑` 或 `A&B (test) [01]` 還能正常啟動嗎？WinPathCheck 在 Windows 上用 CMD、Windows PowerShell 5.1 與 PowerShell 7 測試專案，找出只有換路徑才出現的失敗。
 
@@ -49,7 +49,7 @@ npx winpathcheck --setup "npm.cmd ci" --command "npm.cmd test" --profiles chines
 在 CI 中可指定版本，並將 `--yes` 放在套件名稱前方以略過下載提示。WinPathCheck 的參數則放在套件名稱後方。
 
 ```powershell
-npx --yes winpathcheck@0.1.1 --setup "npm.cmd ci" --command "npm.cmd test" --shells cmd --profiles chinese
+npx --yes winpathcheck@0.1.2 --setup "npm.cmd ci" --command "npm.cmd test" --shells cmd --profiles chinese
 ```
 
 若要測試其他目錄，可加上 `--cwd ..\my-cli`。測試其他語言的專案也可以直接傳入 `--command "python -m pytest"`，需先備妥相應的執行環境。每個 Shell 都會解析你提供的指令，請使用它支援的語法。
@@ -114,7 +114,7 @@ jobs:
           report-path: .winpathcheck/result.json
 ```
 
-Action 輸出 `outcome`、`regressions` 和 `blocked` 並寫入工作摘要。可用 `working-directory` 指定受測子目錄。完整參數見 [Action 設定](action.yml)，測試本機原始碼可參考 [Windows 工作流程](.github/workflows/ci.yml)。
+Action 輸出 `outcome`、`regressions` 和 `blocked` 並寫入工作摘要。可用 `working-directory` 指定受測子目錄。完整參數見 [Action 設定](../action.yml)，測試本機原始碼可參考 [Windows 工作流程](../.github/workflows/ci.yml)。
 
 ## 測試範圍與限制
 
@@ -135,6 +135,6 @@ npm.cmd run smoke
 npm.cmd run probe:npm
 ```
 
-`npm.cmd run smoke` 會離線安裝並執行內附的範例套件。最後一條指令會改透過 npm 產生的啟動腳本執行套件，在部分版本的 CMD 特殊路徑案例會回傳 1。詳細結果見[實測紀錄](docs/verification.md)。如需離線安裝初版，可參考 [v0.1.0 的安裝說明](https://github.com/mapleYH0123/WinPathCheck/blob/v0.1.0/README.md)。
+`npm.cmd run smoke` 會離線安裝並執行內附的範例套件。最後一條指令會改透過 npm 產生的啟動腳本執行套件，在部分版本的 CMD 特殊路徑案例會回傳 1。詳細結果見[實測紀錄](verification.md)。如需離線安裝初版，可參考 [v0.1.0 的安裝說明](https://github.com/mapleYH0123/WinPathCheck/blob/v0.1.0/README.md)。
 
-授權採用 [MIT](LICENSE)。
+授權採用 [MIT](../LICENSE)。

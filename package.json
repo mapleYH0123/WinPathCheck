@@ -1,6 +1,6 @@
 {
   "name": "winpathcheck",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Test Windows command-line tools in clean copies of a project with Unicode, spaces and shell metacharacters in the path.",
   "license": "MIT",
   "repository": {
@@ -23,8 +23,7 @@
     "examples/",
     "docs/",
     "action.js",
-    "action.yml",
-    "README.zh-TW.md"
+    "action.yml"
   ],
   "scripts": {
     "test": "node --test test/*.test.js",
