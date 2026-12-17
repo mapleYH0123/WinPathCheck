@@ -2,11 +2,13 @@
 
 [![Windows checks](https://github.com/mapleYH0123/WinPathCheck/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/mapleYH0123/WinPathCheck/actions/workflows/ci.yml)
 
-[English](README.en.md) · [架構與規劃](docs/architecture.md) · [實測紀錄](docs/verification.md)
+[English](README.en.md) · [下載 v0.1.0](https://github.com/mapleYH0123/WinPathCheck/releases/tag/v0.1.0) · [架構與規劃](docs/architecture.md) · [實測紀錄](docs/verification.md)
 
 同一個 CLI 放到 `中文路徑` 或 `A&B (test) [01]` 還能正常啟動嗎？WinPathCheck 在 Windows 上用 CMD、Windows PowerShell 5.1 與 PowerShell 7 測試專案，找出只有換路徑才出現的失敗。
 
 每個 Shell 先測英文路徑。基準通過才繼續跑特殊路徑，基準失敗會標為 `blocked`。每次安裝及執行都在新的專案複本中進行。
+
+**實測案例**　使用 npm 11.19.1 時，Prettier、TypeScript 和 esbuild 在含 `&` 的目錄都能直接執行，但透過 CMD 呼叫 npm 產生的啟動腳本時都會失敗。可查看[四個開源專案的測試結果與重現步驟](https://github.com/mapleYH0123/WinPathCheck/tree/v0.1.0/checks)。
 
 ## 第一次使用
 
